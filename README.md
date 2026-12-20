@@ -139,6 +139,7 @@ Platforms that support multiple agent frameworks through a unified interface:
 - [Letta](https://github.com/letta-ai/letta) — Framework for building stateful AI agents with long-term memory and self-editing capabilities.
 - [Zep](https://github.com/getzep/zep) — Long-term memory for AI assistants with conversation history, summaries, and vector search.
 - [Chroma](https://github.com/chroma-core/chroma) — Open source embedding database for building AI applications with memory and retrieval.
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ---
 
