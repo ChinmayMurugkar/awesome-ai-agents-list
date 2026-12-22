@@ -124,6 +124,7 @@ Platforms that support multiple agent frameworks through a unified interface:
 - [Arize Phoenix](https://github.com/Arize-ai/phoenix) — Open source observability for LLM applications with tracing, evaluation, and dataset management.
 - [Helicone](https://github.com/Helicone/helicone) — Open source LLM observability platform with logging, caching, rate limiting, and analytics.
 - [Braintrust](https://www.braintrust.dev/) — Platform for evaluating, monitoring, and improving AI applications with logging and scoring.
+- [NeoMundi](https://neomundi.io/product/) — Measures agent responses through an API and SDK and produces signed evidence for evaluation and review.
 - [Weave](https://github.com/wandb/weave) — Weights & Biases toolkit for tracking, evaluating, and improving LLM applications.
 
 ### Sandboxing & Isolation
